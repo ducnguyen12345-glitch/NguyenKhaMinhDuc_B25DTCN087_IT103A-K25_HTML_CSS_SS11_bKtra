@@ -1,0 +1,118 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    font-family: sans-serif;
+    background: #f5f5f5;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.header {
+    background: #C0392B;
+
+    color: white;
+    padding: 0;
+    
+}
+
+.header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+}
+
+.logo {
+    
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.nav {
+    display: flex;
+    gap: 30px;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav a:hover {
+    color: #d4a574;
+}
+
+main{
+    background-color: #fffaf5;
+}
+
+.flex-container{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+
+}
+
+.menu h2{
+    text-align: center;
+    font-weight: 700;
+    font-size: 24px;
+}
+
+.menu{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+
+}
+
+.card{
+width: 300px;
+height: 280px;
+border-radius: 8px;
+text-align: center;
+}
+
+.food-price{
+    color:  #C0392B;
+    font-weight: 700;
+    fon
+}
+
+
+
+
+
+
+
+.footer {
+    background: #2a2a2a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+    flex-shrink: 0;
+    margin-top: auto;
+}
+
+
+
